@@ -48,5 +48,6 @@ public class FactorialPool {
         }
 
         // TODO 3: zamknij pulę
+        pool.shutdown();
     }
 }
